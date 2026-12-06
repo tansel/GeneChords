@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite this repository and the DeepMapper release it depends on."
+title: "Gene chords: analysis code for weak gene sets read as a signed mean"
+abstract: >-
+  Analysis code for the gene chords work. A gene chord is a set of individually
+  weak genes that separates a cell state when each member's z-score is
+  multiplied by its direction and the mean is taken. Code for two manuscripts in
+  preparation, on resting CD4+ T-cell states and on drug response in cancer cell
+  lines.
+authors:
+  - family-names: Ersavas
+    given-names: Tansel
+    orcid: "https://orcid.org/0000-0002-2961-0772"
+repository-code: "https://github.com/tansel/GeneChords"
+version: 0.1.0
+date-released: "2026-12-07"
+license: Apache-2.0
+type: software
+references:
+  - type: software
+    title: DeepMapper
+    authors:
+      - family-names: Ersavas
+        given-names: Tansel
+    doi: "10.5281/zenodo.24892394"
+    version: 1.1.1

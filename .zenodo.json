@@ -1,0 +1,31 @@
+{
+  "upload_type": "software",
+  "title": "Gene chords: analysis code for weak gene sets read as a signed mean",
+  "description": "Analysis code for the gene chords work. A gene chord is a set of individually weak genes that separates a cell state when each member's z-score is multiplied by its direction and the mean is taken. This release holds the code for two manuscripts in preparation, one on resting CD4+ T-cell states (rank bands, transfer across cohorts, highly variable gene retention, attribution and randomisation checks) and one on drug response in cancer cell lines using the Tahoe-100M atlas (drug-response survey, replicate-well floor, KRAS allele panel, CDK4/6 inhibitors, cis coupling). Result records, run logs and the provenance file mapping each reported number to its script and data are held until the manuscripts are submitted. No input data is redistributed; accessions and download dates are in docs/data-sources.md.",
+  "license": "Apache-2.0",
+  "version": "v0.1.0",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ersavas, Tansel",
+      "orcid": "0000-0002-2961-0772"
+    }
+  ],
+  "keywords": [
+    "single-cell",
+    "RNA-seq",
+    "gene-chords",
+    "feature-selection",
+    "highly-variable-genes",
+    "T-cell",
+    "drug-response",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.20967454",
+      "relation": "requires",
+      "scheme": "doi"
+    }
+  ]
+}
