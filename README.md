@@ -49,8 +49,11 @@ The analyses use DeepMapper and its `chords` module.
 - Concept DOI, always the latest release: [10.5281/zenodo.20967454](https://doi.org/10.5281/zenodo.20967454)
 
 ```
-pip install pydeepmapper==1.1.1
+pip install "git+https://github.com/tansel/deepmapper@v1.1.1"
 ```
+
+The PyPI release of `pydeepmapper` is still at 1.0.2 and does not carry the
+`chords` module, so install v1.1.1 from the tag above until PyPI catches up.
 
 Some scripts pre-date the packaged module and carry their own implementation of
 the same reading.
