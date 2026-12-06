@@ -1,5 +1,7 @@
 # Gene chords
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24893577.svg)](https://doi.org/10.5281/zenodo.24893577)
+
 Analysis code for the gene chords work: sets of individually weak genes that
 separate a cell state when read as a mean of signed z-scores. Two manuscripts
 draw on this code, one on resting CD4+ T-cell states and one on drug response
@@ -59,5 +61,9 @@ Apache-2.0. See `LICENSE`.
 
 ## Citing
 
-Until the manuscripts appear, cite the DeepMapper release above and this
-repository.
+Until the manuscripts appear, cite this repository and the DeepMapper release
+it depends on.
+
+- This repository, v0.1.0: [10.5281/zenodo.24893578](https://doi.org/10.5281/zenodo.24893578)
+- This repository, concept DOI, always the latest release: [10.5281/zenodo.24893577](https://doi.org/10.5281/zenodo.24893577)
+- DeepMapper v1.1.1: [10.5281/zenodo.24892394](https://doi.org/10.5281/zenodo.24892394)
